@@ -314,15 +314,8 @@
         3.2. No caso de problemas mecânicos e/ou elétricos (quebra, defeito e/ou desgaste) percebidos em ocasião diversa da manutenção preventiva
         periódica, o LOCATÁRIO deverá informar imediatamente ao LOCADOR, bem como apresentar o veículo a este, no prazo de 24 horas, para reparo a
         ser realizado em oficina mecânica designada pelo LOCADOR.<br>
-        3.3. O LOCADOR manterá proteção veicular no veículo, caso o LOCATÁRIO contrate os planos de seguro descrito no início deste contrato, caso não
-        haja interesse de adquirir proteção veicular por parte do LOCATÁRIO, o veículo seguirá por total responsabilidade civil e criminal do LOCATÁRIO,
-        ficando responsável por quaisquer danos causados ao veículo alugado ou a terceiros.<br>
-        3.3.1 Caso o LOCATÁRIO opte por contratar alguma proteção veicular (seguro para pane, seguro para terceiros, seguro para o veículo alugado e
-        seguro com moto reserva), fica a observação em que o seguro veicular só será válido dentro do perímetro de até 230 km (duzentos e trinta quilómetros)
-        de distância da base da locadora, sendo que, a proteção veicular para terceiros fixada no valor máximo a ser coberto em até R$ 10.000,00 (dez
-        mil reais), caso os danos a terceiros ultrapassar trinta mil reais, o valor excedente deve ser cobrado do LOCATÁRIO.
-        3.4. O LOCADOR não é obrigado a disponibilizar veículo reserva (caso o mesmo não seja contratado previamente) e não se responsabiliza caso o
-        LOCATÁRIO não possa dirigir devido à indisponibilidade do veículo.<br>
+        3.3. Proteção Veícular e IPVA pagos pela Locadora.<br>
+        3.4. Contrato sem Veículo Reserva. Na ocasião de eventos como Assalto, Furto, Acidente e Manutenção o pagamento da semana se mantém sem alteração não sendo paralisado.<br>
         CLÁUSULA 4ª – DAS OBRIGAÇÕES DO LOCATÁRIO<br>
         4.1. É de responsabilidade do LOCATÁRIO, a observância básica dos itens do veículo, como calibragem dos pneus, nível de óleo do motor, nível de
         fluido de freio, observância da marcação, sistema de iluminação e sinalização, entre outros.<br>
@@ -340,17 +333,16 @@
         4.2.3. Qualquer questionamento sobre eventual improcedência de infração de trânsito deverá ser feito exclusivamente pelo LOCATÁRIO perante o
         órgão autuado.<br>
         4.3. Ao ocorrer as multas acima mencionadas, quando a autuação da infração chegar ao LOCADOR, deverá o LOCATÁRIO comparecer em local e
-        data estipulados pelo LOCADOR, para a assinatura do auto de infração, com o intuito de transferência dos pontos para a sua CNH, sob pena de
-        pagamento ao LOCADOR na quantia de R$ 200,00 (duzentos reais), em caso de perda do prazo para a transferência dos pontos.<br>
+        data estipulados pelo LOCADOR, para a assinatura do auto de infração, com o intuito de transferência dos pontos para a sua CNH,
+        sob pena de quebra de contrato, em caso de perda do prazo para a transferência dos pontos.<br>
         4.4. Caso o veículo seja rebocado por estacionamento irregular, ou outra hipótese a qual tenha dado causa, o LOCATÁRIO deverá arcar com todos os
         custos necessários para a recuperação do veículo junto ao respectivo depósito público. O LOCATÁRIO deverá arcar também com multa contratual de
-        R$ 30,00 (trinta reais) por dia pelo período em que a moto estiver no depósito, a título de lucro cessante.<br>
+        R$ 50,00 (cinquenta reais) por dia pelo período em que a moto estiver no depósito, a título de lucro cessante.<br>
         4.5. É proibido o LOCATÁRIO acionar o serviço de proteção veicular do veículo, objeto deste contrato, sem a expressa permissão do LOCADOR, sob
         pena de multa de R$ 200,00 (duzentos reais), além da obrigação de arcar com eventuais custos de reboques e/ou transportes necessários, caso o
         serviço de proteção veicular não os disponibilize mais, devido ao limite de utilizações mensais deste serviço.<br>
-        4.6.O LOCATÁRIO se responsabiliza por quaisquer acessórios do veículo que estiverem em sua posse, como por exemplo chave de ignição,
-        documento do veículo, entre outros. Caso algum acessório do veículo seja perdido ou danificado, o LOCATÁRIO deverá arcar com todos os custos
-        necessários à reposição.<br>
+        4.6. É expressamente proibida a instalação, adaptação ou alteração de qualquer acessório, equipamentos ou componentes na motocicleta. 
+        A proibição inclui alarmes, rastreador, corta corrente.<br>
         4.7. É proibido o LOCATÁRIO sair do perímetro urbano da cidade onde a moto foi alugada, com o veículo objeto deste contrato, sem a autorização
         expressa e por escrito do LOCADOR, sob pena de multa de R$ 150,00 (cento e cinquenta reais), exceto se o LOCATÁRIO adquiriu o plano saída da
         cidade, além do pagamento dos custos para o retorno do veículo para base da locadora, bem como o pagamento de eventuais danos ocorridos com o
@@ -358,9 +350,8 @@
         LOCADOR, bem como a comparecer à delegacia de polícia mais próxima da residência do LOCADOR para registrar a ocorrência.<br>
         4.8. O LOCATÁRIO se compromete a comparecer à sede da empresa de proteção veicular, ou outro local especificado por ela, a fim de cumprir com
         procedimento de indenização do veículo.<br>
-        4.9. Caso o LOCATÁRIO se envolva em sinistro, estando sob efeito de álcool/entorpecentes, ou se não fizer o teste de embriaguez requerido pela
-        autoridade, este deverá pagar ao LOCADOR o valor da tabela FIPE do veículo, caso a indenização da proteção veicular seja negada e/ou com todos
-        os custos inerentes à recuperação do veículo junto ao depósito, em caso de reboque.<br>
+        4.9. Em caso de roubo ou furto do veículo, o LOCATÁRIO se compromete em avisar imediatamente ao LOCADOR,(a ausência da comunicação imediata caracterizará descumprimento contratual)  bem como a 
+        comparecer à delegacia de polícia mais próxima da residência do LOCADOR para registrar a ocorrência.<br>
         4.10. O LOCATÁRIO deve manter as características originais do veículo, deste modo, a instalação de adesivos, pinturas especiais,
         equipamentos e outros, na constatação da falta ou danos e descaracterização do veículo, fica sujeito a multa de R$ 150,00 mais o pagamento
         do reparo ou substituição de peças ou avarias do veículo.<br>
@@ -372,15 +363,15 @@
         por terceiros e/ou para assegurar os direitos regressivos do LOCADOR. O LOCATÁRIO será responsável pelo pagamento de lucros cessantes que
         terceiros possam pleitear judicialmente em razão de conduta irregular do LOCATÁRIO.<br>
         CLÁUSULA 5ª – DAS OBRIGAÇÕES DECORRENTES DE COLISÕES E AVARIAS DO VEÍCULO<br>
-        5.1. É de responsabilidade do LOCATÁRIO o pagamento do reboque, taxas e reparos ao veículo objeto do presente contrato ou a veículo de outrem, na ocorrência de acidentes e colisões sofridas na vigência do presente contrato, quando não contempladas pela cobertura da proteção veicular contratada para este veículo, independente de dolo, culpa, negligência, imprudência ou imperícia do LOCATÁRIO.<br>
-        5.2. Na ocorrência da necessidade do pagamento da cota de participação da proteção veicular, a quantia será integralmente de responsabilidade do LOCATÁRIO, no valor de 10% da Tabela Fipe da moto.<br>
+        5.1. É de responsabilidade integral do LOCATÁRIO o pagamento de todas as despesas decorrentes de acidentes, colisões ou quaisquer outros sinistros envolvendo a motocicleta durante o período de locação, incluindo, mas não se limitando a, reparos, substituição de peças, mão de obra, reboques, taxas e demais custos necessários à recuperação do veículo, quando não contemplados pela cobertura da proteção veicular contratada. Após a apuração e apresentação dos respectivos valores, o pagamento deverá ser realizado imediatamente e à vista pelo LOCATÁRIO, independentemente da existência de dolo, culpa, negligência, imprudência ou imperícia. Qualquer condição de parcelamento dependerá de autorização expressa e excepcional do LOCADOR, mediante acordo formal entre as partes.<br>
+        5.2. Na ocorrência da necessidade do pagamento da cota de participação da proteção veicular, a quantia será integralmente de responsabilidade do LOCATÁRIO, no valor de 15% da Tabela Fipe da moto.<br>
         5.3. Será de responsabilidade do LOCATÁRIO, o pagamento de taxas e diárias para a liberação do veículo decorrentes ao reboque realizado pelo
         Poder Público, nos casos supracitados.<br>
         5.4.A responsabilidade determinada nos itens supracitados permanece estabelecida, inclusive, caso o LOCATÁRIO não se encontre no interior do
         veículo objeto do presente contrato.<br>
         CLÁUSULA 6ª – DO PAGAMENTO EM RAZÃO DA LOCAÇÃO DO VEÍCULO<br>
         6.1.O LOCATÁRIO pagará ao LOCADOR o valor citado no início do contrato semanalmente.<br>
-        6.2. Caso o pagamento seja realizado após a data acordada, o valor sofrerá um acréscimo de R$ 30,00 (trinta reais) a título de multa, bem
+        6.2. Caso o pagamento seja realizado após a data acordada, o valor sofrerá um acréscimo de R$ 60,00 (Sessenta reais) a título de multa, bem
         como um acréscimo de R$ 20,00 (vinte reais) por dia de atraso a título de juros.<br>
         6.3. Após 24 (vinte e quatro) horas do não pagamento semanal acordado, o LOCADOR poderá encerrar o contrato e bloquear o veículo, entendendo
         que o não pagamento confirma o cancelamento do contrato por parte do LOCATÁRIO, e que o LOCADOR poderá usar o valor caução para cobrir os
